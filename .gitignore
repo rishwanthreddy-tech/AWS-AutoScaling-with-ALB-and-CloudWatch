@@ -1,0 +1,10 @@
+# Local and secret files
+.env
+*.pem
+*.key
+credentials
+.aws/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

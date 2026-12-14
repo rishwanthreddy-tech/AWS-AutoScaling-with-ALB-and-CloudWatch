@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">
+<rect width="1400" height="820" fill="#f4f7fb"/>
+<text x="700" y="65" text-anchor="middle" font-family="Arial" font-size="34" font-weight="bold" fill="#123b68">AWS Auto Scaling with ALB and CloudWatch</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="500" y="110" width="400" height="70" rx="16" fill="#dcecff" stroke="#1b65a6" stroke-width="3"/>
+<text x="700" y="154" font-size="25" fill="#123b68">Internet Users</text>
+<path d="M700 180 V230" stroke="#25364a" stroke-width="4" fill="none"/><path d="M688 218 L700 232 L712 218" fill="none" stroke="#25364a" stroke-width="4"/>
+<rect x="430" y="235" width="540" height="90" rx="16" fill="#e9e2ff" stroke="#7145d6" stroke-width="3"/>
+<text x="700" y="273" font-size="26" font-weight="bold" fill="#40228d">Application Load Balancer</text><text x="700" y="305" font-size="19" fill="#40228d">HTTP listener :80</text>
+<path d="M700 325 V370 M700 370 H400 V415 M700 370 H1000 V415" stroke="#25364a" stroke-width="4" fill="none"/>
+<path d="M388 402 L400 416 L412 402 M988 402 L1000 416 L1012 402" stroke="#25364a" stroke-width="4" fill="none"/>
+<rect x="110" y="420" width="580" height="160" rx="18" fill="#fff2df" stroke="#e68a1c" stroke-width="3" stroke-dasharray="10 8"/>
+<rect x="710" y="420" width="580" height="160" rx="18" fill="#fff2df" stroke="#e68a1c" stroke-width="3" stroke-dasharray="10 8"/>
+<text x="400" y="455" font-size="22" font-weight="bold" fill="#9c5100">Auto Scaling Group</text>
+<text x="1000" y="455" font-size="22" font-weight="bold" fill="#9c5100">Two Availability Zones</text>
+<rect x="160" y="480" width="220" height="75" rx="12" fill="#ffe0b5" stroke="#d97910" stroke-width="2"/>
+<rect x="420" y="480" width="220" height="75" rx="12" fill="#ffe0b5" stroke="#d97910" stroke-width="2"/>
+<text x="270" y="525" font-size="22" fill="#7c4300">EC2 instance 1</text><text x="530" y="525" font-size="22" fill="#7c4300">EC2 instance 2</text>
+<rect x="740" y="480" width="220" height="75" rx="12" fill="#ffe0b5" stroke="#d97910" stroke-width="2"/>
+<rect x="1000" y="480" width="220" height="75" rx="12" fill="#ffe0b5" stroke="#d97910" stroke-width="2"/>
+<text x="850" y="525" font-size="22" fill="#7c4300">AZ eu-north-1a</text><text x="1110" y="525" font-size="22" fill="#7c4300">AZ eu-north-1b</text>
+<path d="M700 580 V635" stroke="#25364a" stroke-width="4" fill="none"/><path d="M688 623 L700 637 L712 623" stroke="#25364a" stroke-width="4" fill="none"/>
+<rect x="250" y="645" width="400" height="95" rx="16" fill="#f8dff1" stroke="#c3298b" stroke-width="3"/>
+<text x="450" y="685" font-size="24" font-weight="bold" fill="#8c1760">Amazon CloudWatch</text><text x="450" y="716" font-size="18" fill="#8c1760">Metrics and monitoring</text>
+<rect x="750" y="645" width="400" height="95" rx="16" fill="#ddf3e4" stroke="#259451" stroke-width="3"/>
+<text x="950" y="685" font-size="24" font-weight="bold" fill="#176b39">CPU Target Tracking</text><text x="950" y="716" font-size="18" fill="#176b39">Auto Scaling policy</text>
+</g></svg>
